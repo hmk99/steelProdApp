@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#303e42"/><stop offset="1" stop-color="#11191d"/></linearGradient>
+    <linearGradient id="coil" x2=".95" y2=".85"><stop stop-color="#f0f1eb"/><stop offset=".18" stop-color="#909b9b"/><stop offset=".34" stop-color="#e4e6df"/><stop offset=".53" stop-color="#596568"/><stop offset=".7" stop-color="#c1c8c6"/><stop offset="1" stop-color="#50595b"/></linearGradient>
+    <radialGradient id="eye"><stop stop-color="#172126"/><stop offset=".52" stop-color="#303a3c"/><stop offset=".56" stop-color="#d0d5d1"/><stop offset=".67" stop-color="#646e70"/><stop offset=".84" stop-color="#e6e8e3"/><stop offset="1" stop-color="#667173"/></radialGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v760H0z"/><path fill="url(#grid)" d="M0 0h1200v760H0z"/>
+  <ellipse cx="604" cy="633" rx="398" ry="48" fill="#06090b" opacity=".55"/>
+  <g transform="translate(165 155)">
+    <path d="M124 205h600v234H124z" fill="#4a5558"/><path d="m124 205 92-94h598l-90 94z" fill="#c6ccca"/><path d="m724 205 90-94v234l-90 94z" fill="#293437"/>
+    <ellipse cx="282" cy="196" rx="151" ry="169" fill="url(#coil)"/>
+    <ellipse cx="282" cy="196" rx="111" ry="130" fill="url(#eye)"/>
+    <ellipse cx="282" cy="196" rx="68" ry="81" fill="#364144"/>
+    <ellipse cx="282" cy="196" rx="47" ry="56" fill="#172126"/>
+    <path d="M282 27c83 0 151 76 151 169v162c0 42-67 76-151 76s-151-34-151-76V196c0 50 68 90 151 90s151-40 151-90" fill="url(#coil)" stroke="#d7ddda" stroke-opacity=".45" stroke-width="3"/>
+    <path d="M433 196c0 51-68 92-151 92s-151-41-151-92" fill="none" stroke="#f4f4ef" stroke-opacity=".55" stroke-width="9"/>
+    <path d="M282 27c83 0 151 76 151 169s-68 169-151 169-151-76-151-169 68-169 151-169Z" fill="none" stroke="#eef0eb" stroke-opacity=".58" stroke-width="5"/>
+    <path d="m442 441 89-92h202l-90 92z" fill="#d2d7d2" opacity=".88"/>
+    <path d="M532 349h111v91H532z" fill="#747e80"/>
+  </g>
+  <circle cx="1018" cy="112" r="3" fill="#d17b50" opacity=".8"/><circle cx="1052" cy="149" r="2" fill="#d17b50" opacity=".55"/>
+</svg>

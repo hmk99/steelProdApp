@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#344146"/><stop offset="1" stop-color="#131a1d"/></linearGradient>
+    <linearGradient id="sheet" x2=".9" y2=".15"><stop stop-color="#889294"/><stop offset=".2" stop-color="#e9eae4"/><stop offset=".45" stop-color="#9ca5a5"/><stop offset=".68" stop-color="#f3f2eb"/><stop offset="1" stop-color="#687376"/></linearGradient>
+    <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 4h22M0 12h22M0 19h22" stroke="#fff" stroke-opacity=".18"/></pattern>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v760H0z"/><path fill="url(#grid)" d="M0 0h1200v760H0z"/>
+  <ellipse cx="607" cy="644" rx="400" ry="37" fill="#06090b" opacity=".55"/>
+  <g transform="translate(166 122)">
+    <path d="m85 415 235-135h610l-230 137z" fill="#5c676a"/>
+    <path d="m85 380 235-135h610L700 380z" fill="url(#sheet)"/>
+    <path d="m85 380 615 0v35l-615 0z" fill="#7e888a"/>
+    <path d="m700 380 230-135v36L700 415z" fill="#465154"/>
+    <path d="m155 302 235-135h610L765 302z" fill="url(#sheet)"/>
+    <path d="m155 302 610 0v34l-610 0z" fill="#8a9496"/>
+    <path d="m765 302 235-135v34L765 336z" fill="#515d60"/>
+    <path d="m221 224 235-135h610L831 224z" fill="#e1e4df"/>
+    <path d="m221 224 610 0v34H221z" fill="#99a2a3"/>
+    <path d="m831 224 235-135v34L831 258z" fill="#5c686b"/>
+    <path d="m221 211 235-135h610" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4"/>
+    <path d="M254 178 464 57M303 190 513 69M352 202 562 81" stroke="#fff" stroke-opacity=".18" stroke-width="3"/>
+    <path d="M182 355 394 234M231 367 443 246M280 379 492 258" stroke="#fff" stroke-opacity=".17" stroke-width="3"/>
+    <path d="M789 355 987 240M836 367l198-115M882 378l198-115" stroke="#fff" stroke-opacity=".14" stroke-width="3"/>
+  </g>
+</svg>

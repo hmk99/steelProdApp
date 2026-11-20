@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#354247"/><stop offset="1" stop-color="#151d20"/></linearGradient>
+    <linearGradient id="ingot" x2=".8" y2="1"><stop stop-color="#f2f1e9"/><stop offset=".2" stop-color="#b1bab6"/><stop offset=".52" stop-color="#687477"/><stop offset=".72" stop-color="#e0e3de"/><stop offset="1" stop-color="#879193"/></linearGradient>
+    <pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 2h12M0 8h12" stroke="#fff" stroke-opacity=".08"/></pattern>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v760H0z"/><path fill="url(#grid)" d="M0 0h1200v760H0z"/>
+  <ellipse cx="606" cy="640" rx="404" ry="38" fill="#06090b" opacity=".55"/>
+  <g transform="translate(184 158)">
+    <path d="m86 370 114-89h604l113 89-114 119H199z" fill="#566266"/>
+    <path d="m86 370 114-89h604l113 89H313z" fill="url(#ingot)"/>
+    <path d="m86 370 227 0v118H199z" fill="#596568"/>
+    <path d="m313 370 604 0-114 118H313z" fill="#8a9495"/>
+    <path d="m200 281 114-103h602l-112 103z" fill="#d7dcd6"/>
+    <path d="m314 370 113-90h603l-112 90z" fill="url(#ingot)"/>
+    <path d="m427 280 603 0v90H427z" fill="#6a7578"/>
+    <path d="M210 310h560" stroke="#fff" stroke-opacity=".36" stroke-width="5"/>
+    <path d="M327 398h510" stroke="#fff" stroke-opacity=".24" stroke-width="4"/>
+    <path d="m744 153 7 19 20 1-16 12 6 19-17-11-17 11 6-19-16-12 20-1z" fill="#d17b50" opacity=".8"/>
+    <circle cx="844" cy="190" r="4" fill="#ecc091"/><circle cx="891" cy="217" r="3" fill="#ecc091" opacity=".7"/>
+  </g>
+</svg>
